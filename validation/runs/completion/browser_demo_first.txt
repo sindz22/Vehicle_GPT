@@ -1,0 +1,9 @@
+initial screenshot
+1 Summarize TripB38 4.52
+2 Predict its battery temperature at 120 seconds 0.712
+3 Compare it with TripA01 0.661
+4 Show its events 0.575
+5 Show events for TripA05 2.43
+6 Unlock the car 0.585
+Qwen demo captured
+{'scope': 'Real local headless Chromium browser. Timing from pressing Enter until expected response appears. First six requests rules mode; final request Qwen enabled. App server restricted to two x86 cores; browser not restricted. External HTTP requests blocked by browser route.', 'measurements': [{'question': 'Summarize TripB38', 'visible_answer_seconds': 4.519931610999947}, {'question': 'Predict its battery temperature at 120 seconds', 'visible_answer_seconds': 0.7119374150001931}, {'question': 'Compare it with TripA01', 'visible_answer_seconds': 0.6613035699999728}, {'question': 'Show its events', 'visible_answer_seconds': 0.5754091230000995}, {'question': 'Show events for TripA05', 'visible_answer_seconds': 2.430393374999994}, {'question': 'Unlock the car', 'visible_answer_seconds': 0.5854595700000118}, {'question': 'Give me a recap of TripA01 (Qwen enabled)', 'visible_answer_seconds': 0.630200061000096}], 'blocked_external_request_count': 0, 'median_visible_seconds': 0.6613035699999728, 'max_visible_seconds': 4.519931610999947}

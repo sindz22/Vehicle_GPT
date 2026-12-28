@@ -1,0 +1,11 @@
+realdriving_5.csv checksum verified Coverage only; units, sign convention and model eligibility require separate validation.
+realdriving_7.csv checksum verified Coverage only; units, sign convention and model eligibility require separate validation.
+realdriving_3.csv checksum verified Coverage only; units, sign convention and model eligibility require separate validation.
+realdriving_4.csv checksum verified Coverage only; units, sign convention and model eligibility require separate validation.
+realdriving_6.csv checksum verified Coverage only; units, sign convention and model eligibility require separate validation.
+realdriving_9.csv checksum verified Coverage only; units, sign convention and model eligibility require separate validation.
+realdriving_8.csv checksum verified Coverage only; units, sign convention and model eligibility require separate validation.
+realdriving_28.csv checksum verified Coverage only; units, sign convention and model eligibility require separate validation.
+realdriving_27.csv checksum verified Coverage only; units, sign convention and model eligibility require separate validation.
+realdriving_26.csv checksum verified Coverage only; units, sign convention and model eligibility require separate validation.
+Previously verified 19; unverified before probe 73; attempted 10; newly verified 10.

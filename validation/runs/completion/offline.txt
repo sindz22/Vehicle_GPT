@@ -1,0 +1,14 @@
+2026-12-26 05:59:43.878 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-26 05:59:48.167 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-26 05:59:49.711 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+Conversation, invalid-input, simulated-date and read-only tests passed.
+App checks passed: follow-ups, ambiguity, graph sync, refusals, reset and session isolation.
+Give me a recap of TripA01 INT8 Qwen (checked) TripA01 excerpt covers 920 s and 7.01 km. Mean and peak speeds were 27.4 and 52.8 km/h. Net discharge was 1.180 kWh. Recorded events including simulations: 1.
+Compare TripA01 with TripA05 INT8 Qwen (checked) TripA01 excerpt covered 7.01 km, 0.168 kWh/km and 21.0–22.0 °C. TripA05 excerpt covered 11.62 km, 0.120 kWh/km and 27.0–27.0 °C.
+Predict battery temperature for TripA05 at 120 s INT8 Qwen (checked) TripA05: At 150 s the forecast is 27.003 °C. Recorded temperature at 120 s: 27.000 °C. Actual recorded temperature at 150 s: 27.000 °C (shown separately for comparison).
+What affected battery temperature in TripA05? INT8 Qwen (checked) Largest mean absolute model contributions on up to 32 evenly spaced samples in °C (associations only) — batt_power_kw_avg 0.011466, battery_current 0.0083325, battery_temperature 0.0075762
+Show events for TripA05 INT8 Qwen (checked) TripA05 at 179 s, CAN replay (Simulated voltage dropout at 0 V)
+Unlock the car for TripA05 Rules I cannot answer that from vehicle data. VehicleGPT is read-only and cannot control the car or access unsupported data.
+2026-12-26 06:00:07.487 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+Language integration and missing-weight fallback passed.
+Offline application checks passed; zero attempted non-loopback Python connections. OS-level disconnect was not performed.

@@ -1,0 +1,8 @@
+# Sources, attribution and release review
+
+- Main BMW i3 dataset: Matthias Steinstraeter, Johannes Buberger and Dimitar Trifonov (2020), *Battery and Heating Data in Real Driving Cycles*, IEEE DataPort, https://doi.org/10.21227/6JR9-5235. Bibliographic metadata and trip counts are consistent with this source; the primary download licence was not confirmed. Ask the teammate who acquired it to verify the exact source and redistribution terms before making any data or derived-data archive public. This is a private team handoff, not a public release.
+- Porsche Taycan dataset: Nico Rosenberger and Markus Lienkamp (2025), *CAN Data of a Porsche Taycan during Real-world Driving Scenarios*, Technical University of Munich, https://doi.org/10.14459/2025mp1774217.001. Catalogue attribution CC BY 4.0: https://creativecommons.org/licenses/by/4.0/. Original and expanded studies select columns, screen values, average to one-second intervals, forward fill at most two seconds, and derive power. Source unit and sign conventions remain unverified. Raw files omitted from the handoff.
+- Qwen2.5-0.5B-Instruct: Qwen team, Apache-2.0. See edge_model/LICENSE and NOTICE.txt for original revision and transformations. Original team weights unchanged.
+- Project code and prior artifacts: original team repository, baseline 7f97b96. No new project-code licence has been assumed; confirm the team's licence and permissions before public release.
+
+Do not redistribute classmates' identities, private responses, credentials, or real driver-identifying data. Stored dates and selected events are explicitly simulated.

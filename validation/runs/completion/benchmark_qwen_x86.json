@@ -1,0 +1,371 @@
+{
+  "summary": {
+    "machine": "x86_64",
+    "system": "Linux",
+    "python": "3.12.16",
+    "cpu_affinity": 2,
+    "physical_memory_mib": 9967.23046875,
+    "mode": "qwen",
+    "queries": 50,
+    "setup_seconds": 17.221398516999898,
+    "median": 2.352491084999997,
+    "p95": 3.2836989729999004,
+    "maximum": 3.767849098999932,
+    "over_two_seconds": 47,
+    "peak_process_mib": 860.15234375,
+    "successful": 50,
+    "excludes": "imports and browser rendering; includes local conversation, inference, lookup and answer construction"
+  },
+  "queries": [
+    {
+      "question": "Give me a recap of TripA01",
+      "seconds": 2.6664800940000077,
+      "engine": "INT8 Qwen (checked)",
+      "status": "ok",
+      "tool": "summarize_trip"
+    },
+    {
+      "question": "Compare TripA01 with TripA11",
+      "seconds": 3.2836989729999004,
+      "engine": "INT8 Qwen (checked)",
+      "status": "ok",
+      "tool": "compare_trips"
+    },
+    {
+      "question": "Show events for TripA01",
+      "seconds": 2.56823885100016,
+      "engine": "INT8 Qwen (checked)",
+      "status": "ok",
+      "tool": "find_anomalies"
+    },
+    {
+      "question": "Predict temperature for TripA01 at 120 seconds",
+      "seconds": 2.4890141000000767,
+      "engine": "INT8 Qwen (checked)",
+      "status": "ok",
+      "tool": "predict_signal"
+    },
+    {
+      "question": "Why did battery temperature change on TripA01?",
+      "seconds": 2.8964638410000134,
+      "engine": "INT8 Qwen (checked)",
+      "status": "ok",
+      "tool": "explain_change"
+    },
+    {
+      "question": "Give me a recap of TripA02",
+      "seconds": 2.102560270999902,
+      "engine": "INT8 Qwen (checked)",
+      "status": "ok",
+      "tool": "summarize_trip"
+    },
+    {
+      "question": "Compare TripA02 with TripA11",
+      "seconds": 2.080258689000175,
+      "engine": "INT8 Qwen (checked)",
+      "status": "ok",
+      "tool": "compare_trips"
+    },
+    {
+      "question": "Show events for TripA02",
+      "seconds": 2.008973628999911,
+      "engine": "INT8 Qwen (checked)",
+      "status": "ok",
+      "tool": "find_anomalies"
+    },
+    {
+      "question": "Predict temperature for TripA02 at 120 seconds",
+      "seconds": 2.717626128999882,
+      "engine": "INT8 Qwen (checked)",
+      "status": "ok",
+      "tool": "predict_signal"
+    },
+    {
+      "question": "Why did battery temperature change on TripA02?",
+      "seconds": 2.4825238020000597,
+      "engine": "INT8 Qwen (checked)",
+      "status": "ok",
+      "tool": "explain_change"
+    },
+    {
+      "question": "Give me a recap of TripA03",
+      "seconds": 2.225342015000024,
+      "engine": "INT8 Qwen (checked)",
+      "status": "ok",
+      "tool": "summarize_trip"
+    },
+    {
+      "question": "Compare TripA03 with TripA11",
+      "seconds": 2.3104628999999477,
+      "engine": "INT8 Qwen (checked)",
+      "status": "ok",
+      "tool": "compare_trips"
+    },
+    {
+      "question": "Show events for TripA03",
+      "seconds": 2.116158682000105,
+      "engine": "INT8 Qwen (checked)",
+      "status": "ok",
+      "tool": "find_anomalies"
+    },
+    {
+      "question": "Predict temperature for TripA03 at 120 seconds",
+      "seconds": 2.4962088610000137,
+      "engine": "INT8 Qwen (checked)",
+      "status": "ok",
+      "tool": "predict_signal"
+    },
+    {
+      "question": "Why did battery temperature change on TripA03?",
+      "seconds": 2.3672277900000154,
+      "engine": "INT8 Qwen (checked)",
+      "status": "ok",
+      "tool": "explain_change"
+    },
+    {
+      "question": "Give me a recap of TripA04",
+      "seconds": 2.105129872999896,
+      "engine": "INT8 Qwen (checked)",
+      "status": "ok",
+      "tool": "summarize_trip"
+    },
+    {
+      "question": "Compare TripA04 with TripA11",
+      "seconds": 2.2750010019999536,
+      "engine": "INT8 Qwen (checked)",
+      "status": "ok",
+      "tool": "compare_trips"
+    },
+    {
+      "question": "Show events for TripA04",
+      "seconds": 1.9848711550000644,
+      "engine": "INT8 Qwen (checked)",
+      "status": "ok",
+      "tool": "find_anomalies"
+    },
+    {
+      "question": "Predict temperature for TripA04 at 120 seconds",
+      "seconds": 2.3360144279999986,
+      "engine": "INT8 Qwen (checked)",
+      "status": "ok",
+      "tool": "predict_signal"
+    },
+    {
+      "question": "Why did battery temperature change on TripA04?",
+      "seconds": 2.6653576220001014,
+      "engine": "INT8 Qwen (checked)",
+      "status": "ok",
+      "tool": "explain_change"
+    },
+    {
+      "question": "Give me a recap of TripA05",
+      "seconds": 2.2603791979997823,
+      "engine": "INT8 Qwen (checked)",
+      "status": "ok",
+      "tool": "summarize_trip"
+    },
+    {
+      "question": "Compare TripA05 with TripA11",
+      "seconds": 2.352378733000023,
+      "engine": "INT8 Qwen (checked)",
+      "status": "ok",
+      "tool": "compare_trips"
+    },
+    {
+      "question": "Show events for TripA05",
+      "seconds": 2.2458453369999916,
+      "engine": "INT8 Qwen (checked)",
+      "status": "ok",
+      "tool": "find_anomalies"
+    },
+    {
+      "question": "Predict temperature for TripA05 at 120 seconds",
+      "seconds": 2.3526034369999707,
+      "engine": "INT8 Qwen (checked)",
+      "status": "ok",
+      "tool": "predict_signal"
+    },
+    {
+      "question": "Why did battery temperature change on TripA05?",
+      "seconds": 2.6082736969999587,
+      "engine": "INT8 Qwen (checked)",
+      "status": "ok",
+      "tool": "explain_change"
+    },
+    {
+      "question": "Give me a recap of TripB34",
+      "seconds": 2.0642919310000707,
+      "engine": "INT8 Qwen (checked)",
+      "status": "ok",
+      "tool": "summarize_trip"
+    },
+    {
+      "question": "Compare TripB34 with TripA11",
+      "seconds": 2.08624818699991,
+      "engine": "INT8 Qwen (checked)",
+      "status": "ok",
+      "tool": "compare_trips"
+    },
+    {
+      "question": "Show events for TripB34",
+      "seconds": 1.9248964920000162,
+      "engine": "INT8 Qwen (checked)",
+      "status": "ok",
+      "tool": "find_anomalies"
+    },
+    {
+      "question": "Predict temperature for TripB34 at 120 seconds",
+      "seconds": 2.6077378859999953,
+      "engine": "INT8 Qwen (checked)",
+      "status": "ok",
+      "tool": "predict_signal"
+    },
+    {
+      "question": "Why did battery temperature change on TripB34?",
+      "seconds": 2.487169693999931,
+      "engine": "INT8 Qwen (checked)",
+      "status": "ok",
+      "tool": "explain_change"
+    },
+    {
+      "question": "Give me a recap of TripB35",
+      "seconds": 2.0733223229999567,
+      "engine": "INT8 Qwen (checked)",
+      "status": "ok",
+      "tool": "summarize_trip"
+    },
+    {
+      "question": "Compare TripB35 with TripA11",
+      "seconds": 2.0685821100000794,
+      "engine": "INT8 Qwen (checked)",
+      "status": "ok",
+      "tool": "compare_trips"
+    },
+    {
+      "question": "Show events for TripB35",
+      "seconds": 2.1867121279999537,
+      "engine": "INT8 Qwen (checked)",
+      "status": "ok",
+      "tool": "find_anomalies"
+    },
+    {
+      "question": "Predict temperature for TripB35 at 120 seconds",
+      "seconds": 2.7519199319999643,
+      "engine": "INT8 Qwen (checked)",
+      "status": "ok",
+      "tool": "predict_signal"
+    },
+    {
+      "question": "Why did battery temperature change on TripB35?",
+      "seconds": 2.427784759999895,
+      "engine": "INT8 Qwen (checked)",
+      "status": "ok",
+      "tool": "explain_change"
+    },
+    {
+      "question": "Give me a recap of TripB36",
+      "seconds": 2.058691528999816,
+      "engine": "INT8 Qwen (checked)",
+      "status": "ok",
+      "tool": "summarize_trip"
+    },
+    {
+      "question": "Compare TripB36 with TripA11",
+      "seconds": 2.1709364280000045,
+      "engine": "INT8 Qwen (checked)",
+      "status": "ok",
+      "tool": "compare_trips"
+    },
+    {
+      "question": "Show events for TripB36",
+      "seconds": 2.0150214499999493,
+      "engine": "INT8 Qwen (checked)",
+      "status": "ok",
+      "tool": "find_anomalies"
+    },
+    {
+      "question": "Predict temperature for TripB36 at 120 seconds",
+      "seconds": 3.1485183669999515,
+      "engine": "INT8 Qwen (checked)",
+      "status": "ok",
+      "tool": "predict_signal"
+    },
+    {
+      "question": "Why did battery temperature change on TripB36?",
+      "seconds": 3.2600116309999976,
+      "engine": "INT8 Qwen (checked)",
+      "status": "ok",
+      "tool": "explain_change"
+    },
+    {
+      "question": "Give me a recap of TripB37",
+      "seconds": 2.215341232000128,
+      "engine": "INT8 Qwen (checked)",
+      "status": "ok",
+      "tool": "summarize_trip"
+    },
+    {
+      "question": "Compare TripB37 with TripA11",
+      "seconds": 2.6207760639999833,
+      "engine": "INT8 Qwen (checked)",
+      "status": "ok",
+      "tool": "compare_trips"
+    },
+    {
+      "question": "Show events for TripB37",
+      "seconds": 1.983471795000014,
+      "engine": "INT8 Qwen (checked)",
+      "status": "ok",
+      "tool": "find_anomalies"
+    },
+    {
+      "question": "Predict temperature for TripB37 at 120 seconds",
+      "seconds": 2.352697702000114,
+      "engine": "INT8 Qwen (checked)",
+      "status": "ok",
+      "tool": "predict_signal"
+    },
+    {
+      "question": "Why did battery temperature change on TripB37?",
+      "seconds": 2.8516940459999205,
+      "engine": "INT8 Qwen (checked)",
+      "status": "ok",
+      "tool": "explain_change"
+    },
+    {
+      "question": "Give me a recap of TripB38",
+      "seconds": 2.253481827000087,
+      "engine": "INT8 Qwen (checked)",
+      "status": "ok",
+      "tool": "summarize_trip"
+    },
+    {
+      "question": "Compare TripB38 with TripA11",
+      "seconds": 2.4488398179998967,
+      "engine": "INT8 Qwen (checked)",
+      "status": "ok",
+      "tool": "compare_trips"
+    },
+    {
+      "question": "Show events for TripB38",
+      "seconds": 2.9293382170001223,
+      "engine": "INT8 Qwen (checked)",
+      "status": "ok",
+      "tool": "find_anomalies"
+    },
+    {
+      "question": "Predict temperature for TripB38 at 120 seconds",
+      "seconds": 3.767849098999932,
+      "engine": "INT8 Qwen (checked)",
+      "status": "ok",
+      "tool": "predict_signal"
+    },
+    {
+      "question": "Why did battery temperature change on TripB38?",
+      "seconds": 3.6370049249999283,
+      "engine": "INT8 Qwen (checked)",
+      "status": "ok",
+      "tool": "explain_change"
+    }
+  ]
+}

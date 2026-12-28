@@ -1,0 +1,93 @@
+realdriving_4.csv checksum verified Coverage only; units, sign convention and model eligibility require separate validation.
+realdriving_6.csv checksum verified Coverage only; units, sign convention and model eligibility require separate validation.
+realdriving_5.csv checksum verified Coverage only; units, sign convention and model eligibility require separate validation.
+realdriving_3.csv checksum verified Coverage only; units, sign convention and model eligibility require separate validation.
+realdriving_7.csv checksum verified Coverage only; units, sign convention and model eligibility require separate validation.
+realdriving_8.csv checksum verified Coverage only; units, sign convention and model eligibility require separate validation.
+realdriving_9.csv checksum verified Coverage only; units, sign convention and model eligibility require separate validation.
+realdriving_10.csv checksum verified Coverage only; units, sign convention and model eligibility require separate validation.
+realdriving_1.csv checksum verified Coverage only; units, sign convention and model eligibility require separate validation.
+realdriving_12.csv checksum verified Coverage only; units, sign convention and model eligibility require separate validation.
+realdriving_2.csv checksum verified Coverage only; units, sign convention and model eligibility require separate validation.
+realdriving_11.csv checksum verified Coverage only; units, sign convention and model eligibility require separate validation.
+realdriving_16.csv checksum verified Coverage only; units, sign convention and model eligibility require separate validation.
+realdriving_13.csv checksum verified Coverage only; units, sign convention and model eligibility require separate validation.
+realdriving_19.csv checksum verified Coverage only; units, sign convention and model eligibility require separate validation.
+realdriving_15.csv not verified curl: (28) Operation timed out after 20292 milliseconds with 0 bytes received
+realdriving_14.csv not verified curl: (28) Operation timed out after 20528 milliseconds with 0 bytes received
+realdriving_17.csv not verified curl: (28) Operation timed out after 20280 milliseconds with 0 bytes received
+realdriving_18.csv not verified curl: (28) Operation timed out after 20002 milliseconds with 0 bytes received
+realdriving_20.csv not verified curl: (28) Operation timed out after 20909 milliseconds with 0 bytes received
+realdriving_22.csv not verified curl: (28) Operation timed out after 20002 milliseconds with 0 bytes received
+realdriving_23.csv not verified curl: (28) Operation timed out after 20002 milliseconds with 0 bytes received
+realdriving_21.csv not verified curl: (28) Operation timed out after 20002 milliseconds with 0 bytes received
+realdriving_26.csv checksum verified Coverage only; units, sign convention and model eligibility require separate validation.
+realdriving_27.csv checksum verified Coverage only; units, sign convention and model eligibility require separate validation.
+realdriving_28.csv checksum verified Coverage only; units, sign convention and model eligibility require separate validation.
+realdriving_24.csv not verified curl: (28) Operation timed out after 20002 milliseconds with 0 bytes received
+realdriving_25.csv not verified curl: (28) Operation timed out after 20002 milliseconds with 0 bytes received
+realdriving_29.csv not verified curl: (28) Operation timed out after 20002 milliseconds with 0 bytes received
+realdriving_30.csv not verified curl: (28) Operation timed out after 20003 milliseconds with 0 bytes received
+realdriving_31.csv not verified curl: (28) Operation timed out after 20002 milliseconds with 0 bytes received
+realdriving_32.csv not verified curl: (28) Operation timed out after 20002 milliseconds with 0 bytes received
+realdriving_33.csv not verified curl: (28) Operation timed out after 20002 milliseconds with 0 bytes received
+realdriving_34.csv not verified curl: (28) Operation timed out after 20002 milliseconds with 0 bytes received
+realdriving_35.csv not verified curl: (28) Operation timed out after 20002 milliseconds with 0 bytes received
+realdriving_36.csv not verified curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received
+realdriving_37.csv not verified curl: (28) Operation timed out after 20004 milliseconds with 0 bytes received
+realdriving_38.csv not verified curl: (28) Operation timed out after 20002 milliseconds with 0 bytes received
+realdriving_39.csv not verified curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received
+realdriving_40.csv not verified curl: (28) Operation timed out after 20002 milliseconds with 0 bytes received
+realdriving_41.csv not verified curl: (28) Operation timed out after 20002 milliseconds with 0 bytes received
+realdriving_42.csv not verified curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received
+realdriving_43.csv not verified curl: (28) Operation timed out after 20002 milliseconds with 0 bytes received
+realdriving_44.csv not verified curl: (28) Operation timed out after 20003 milliseconds with 0 bytes received
+realdriving_45.csv not verified curl: (28) Operation timed out after 20002 milliseconds with 0 bytes received
+realdriving_46.csv not verified curl: (28) Operation timed out after 20002 milliseconds with 0 bytes received
+realdriving_47.csv not verified curl: (28) Operation timed out after 20002 milliseconds with 0 bytes received
+realdriving_48.csv not verified curl: (28) Operation timed out after 20002 milliseconds with 0 bytes received
+realdriving_49.csv not verified curl: (28) Operation timed out after 20002 milliseconds with 0 bytes received
+realdriving_50.csv not verified curl: (28) Operation timed out after 20003 milliseconds with 0 bytes received
+realdriving_51.csv not verified curl: (28) Operation timed out after 20002 milliseconds with 0 bytes received
+realdriving_52.csv not verified curl: (28) Operation timed out after 20003 milliseconds with 0 bytes received
+realdriving_53.csv not verified curl: (28) Operation timed out after 20002 milliseconds with 0 bytes received
+realdriving_54.csv not verified curl: (28) Operation timed out after 20002 milliseconds with 0 bytes received
+realdriving_55.csv not verified curl: (28) Operation timed out after 20002 milliseconds with 0 bytes received
+realdriving_56.csv not verified curl: (28) Operation timed out after 20004 milliseconds with 0 bytes received
+realdriving_57.csv not verified curl: (28) Operation timed out after 20004 milliseconds with 0 bytes received
+realdriving_58.csv not verified curl: (28) Operation timed out after 20002 milliseconds with 0 bytes received
+realdriving_59.csv not verified curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received
+realdriving_60.csv not verified curl: (28) Operation timed out after 20002 milliseconds with 0 bytes received
+realdriving_61.csv not verified curl: (28) Operation timed out after 20002 milliseconds with 0 bytes received
+realdriving_62.csv not verified curl: (28) Operation timed out after 20009 milliseconds with 0 bytes received
+realdriving_63.csv not verified curl: (28) Operation timed out after 20002 milliseconds with 0 bytes received
+realdriving_64.csv not verified curl: (28) Operation timed out after 20002 milliseconds with 0 bytes received
+realdriving_65.csv not verified curl: (28) Operation timed out after 20003 milliseconds with 0 bytes received
+realdriving_66.csv not verified curl: (28) Operation timed out after 20002 milliseconds with 0 bytes received
+realdriving_67.csv not verified curl: (28) Operation timed out after 20002 milliseconds with 0 bytes received
+realdriving_68.csv not verified curl: (28) Operation timed out after 20002 milliseconds with 0 bytes received
+realdriving_69.csv not verified curl: (28) Operation timed out after 20002 milliseconds with 0 bytes received
+realdriving_70.csv not verified curl: (28) Operation timed out after 20003 milliseconds with 0 bytes received
+realdriving_71.csv not verified curl: (28) Operation timed out after 20002 milliseconds with 0 bytes received
+realdriving_72.csv not verified curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received
+realdriving_73.csv not verified curl: (28) Operation timed out after 20002 milliseconds with 0 bytes received
+realdriving_74.csv not verified curl: (28) Operation timed out after 20002 milliseconds with 0 bytes received
+realdriving_75.csv not verified curl: (28) Operation timed out after 20003 milliseconds with 0 bytes received
+realdriving_76.csv not verified curl: (28) Operation timed out after 20002 milliseconds with 0 bytes received
+realdriving_77.csv not verified curl: (28) Operation timed out after 20002 milliseconds with 0 bytes received
+realdriving_78.csv not verified curl: (28) Operation timed out after 20002 milliseconds with 0 bytes received
+realdriving_79.csv not verified curl: (28) Operation timed out after 20002 milliseconds with 0 bytes received
+realdriving_80.csv not verified curl: (28) Operation timed out after 20002 milliseconds with 0 bytes received
+realdriving_81.csv not verified curl: (28) Operation timed out after 20007 milliseconds with 0 bytes received
+realdriving_82.csv not verified curl: (28) Operation timed out after 20004 milliseconds with 0 bytes received
+realdriving_83.csv not verified curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received
+realdriving_85.csv not verified curl: (22) The requested URL returned error: 503
+realdriving_84.csv not verified curl: (22) The requested URL returned error: 503
+realdriving_86.csv not verified curl: (22) The requested URL returned error: 503
+realdriving_89.csv checksum verified Coverage only; units, sign convention and model eligibility require separate validation.
+realdriving_90.csv checksum verified Coverage only; units, sign convention and model eligibility require separate validation.
+realdriving_91.csv checksum verified Coverage only; units, sign convention and model eligibility require separate validation.
+realdriving_88.csv checksum verified Coverage only; units, sign convention and model eligibility require separate validation.
+realdriving_92.csv checksum verified Coverage only; units, sign convention and model eligibility require separate validation.
+realdriving_87.csv not verified curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received
+Previously verified 19; candidate files 92; attempted 92; verified in current probe 23.

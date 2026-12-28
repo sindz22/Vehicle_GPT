@@ -1,0 +1,74 @@
+Baseline commit 7f97b96
+Sat Dec 26 05:52:21 UTC 2026
+Python 3.12.16
+Linux x86_64
+COMMAND: python verify.py
+Running checks
+Summarize TripA01 TripA01 excerpt covers 920 s and 7.01 km. Mean and peak speeds were 27.4 and 52.8 km/h. Net discharge was 1.180 kWh. Recorded events including simulations: 1.
+Compare TripA01 and TripA05 TripA01 excerpt covered 7.01 km, 0.168 kWh/km and 21.0–22.0 °C. TripA05 excerpt covered 11.62 km, 0.120 kWh/km and 27.0–27.0 °C.
+Show events for TripA01 TripA01 at 519 s, ADAS disengagement (Simulated example)
+Predict battery temperature for TripA05 at 120 s At 150 s the forecast is 27.003 °C.
+Explain temperature change in TripA05 Largest mean absolute model contributions on up to 32 evenly spaced samples in °C (associations only) — batt_power_kw_avg 0.011466, battery_current 0.0083325, battery_temperature 0.0075762
+Checks passed
+Running check_models
+All 18 saved models reproduced their first test forecast
+Running verify_results
+                target  seed  training_mean        MAE       RMSE
+0        batt_power_kw     1      -5.561699   9.430714  14.972938
+1        batt_power_kw     2      -7.647255  15.666952  22.331522
+2        batt_power_kw    42      -6.036580  11.400958  17.190908
+3  battery_temperature     1      15.460591   6.520250   7.687490
+4  battery_temperature     2      15.458427   6.235434   7.385802
+5  battery_temperature    42      15.584621   7.032128   8.051871
+All 24 model evaluations verified
+Running test_app
+2026-12-26 05:52:46.412 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+App checks passed
+Running test_router
+Request checks passed
+Running test_language_app
+2026-12-26 05:53:03.717 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-26 05:53:10.287 Uncaught app execution
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>/.venv/lib/python3.12/site-packages/streamlit/runtime/scriptrunner/exec_code.py", line 136, in exec_func_with_error_handling
+    result = func()
+             ^^^^^^
+  File "<PROJECT_ROOT>/.venv/lib/python3.12/site-packages/streamlit/runtime/scriptrunner/script_runner.py", line 1011, in code_to_exec
+    exec(code, cast("types.ModuleType", module).__dict__)  # noqa: S102
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<BASELINE_COPY>/app.py", line 32, in <module>
+    model, lock = load_router()
+                  ^^^^^^^^^^^^^
+  File "<PROJECT_ROOT>/.venv/lib/python3.12/site-packages/streamlit/runtime/caching/cache_utils.py", line 840, in __call__
+    return self._get_or_create_cached_value(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PROJECT_ROOT>/.venv/lib/python3.12/site-packages/streamlit/runtime/caching/cache_utils.py", line 906, in _get_or_create_cached_value
+    return self._handle_cache_miss(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PROJECT_ROOT>/.venv/lib/python3.12/site-packages/streamlit/runtime/caching/cache_utils.py", line 977, in _handle_cache_miss
+    computed_value = self._info.func(*func_args, **func_kwargs)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<BASELINE_COPY>/app.py", line 27, in load_router
+    return Router(), Lock()
+           ^^^^^^^^
+  File "<PROJECT_ROOT>/.venv/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 157, in no_grad
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "<BASELINE_COPY>/edge.py", line 29, in __init__
+    self.run(self.tok.encode(PROMPT).ids, True)
+             ^^^^^^^^^^^^^^^
+AttributeError: 'tokenizers.Tokenizer' object has no attribute 'encode'
+Traceback (most recent call last):
+  File "<BASELINE_COPY>/test_language_app.py", line 5, in <module>
+    assert not app.exception and not app.warning
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+Traceback (most recent call last):
+  File "<BASELINE_COPY>/verify.py", line 18, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "<BASELINE_COPY>/verify.py", line 16, in main
+    subprocess.run([sys.executable,script+'.py'],cwd=root,check=True)
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['<PROJECT_ROOT>/.venv/bin/python', 'test_language_app.py']' returned non-zero exit status 1.

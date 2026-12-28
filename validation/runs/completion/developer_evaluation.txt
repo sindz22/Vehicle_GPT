@@ -1,0 +1,3 @@
+rules 30 / 30 engines {'Rules': 30}
+qwen_enabled 30 / 30 engines {'INT8 Qwen (checked)': 18, 'Rules (Qwen fallback)': 3, 'Rules': 9}
+Results saved: developer_evaluation.csv

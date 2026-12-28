@@ -1,0 +1,14 @@
+<CLEAN_VENV>/lib/python3.12/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+<CLEAN_VENV>/lib/python3.12/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+<CLEAN_VENV>/lib/python3.12/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+Usable trips: ['realdriving_2', 'realdriving_28', 'realdriving_3', 'realdriving_4', 'realdriving_88', 'realdriving_89', 'realdriving_90', 'realdriving_91', 'realdriving_92']
+                     MAE                  RMSE           
+                    mean        std       mean        std
+model                                                    
+LightGBM       27.654623  18.681759  43.769943  31.315783
+Persistence    28.634140  19.927706  46.023098  32.933057
+Training mean  25.483617   9.842025  37.456425  19.940037
+Expanded held-out scores reproduced exactly from included processed cache (all 9 rows).

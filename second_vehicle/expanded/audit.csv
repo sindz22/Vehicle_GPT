@@ -1,0 +1,93 @@
+trip,source,status,seconds,complete_power_seconds,temperature_seconds
+realdriving_1,verified raw,insufficient simultaneous power signals,6122.0,0.0,0.0
+realdriving_10,verified raw,insufficient simultaneous power signals,6200.0,0.0,0.0
+realdriving_11,verified raw,insufficient simultaneous power signals,6727.0,0.0,0.0
+realdriving_12,verified raw,insufficient simultaneous power signals,5497.0,0.0,0.0
+realdriving_13,verified raw,insufficient simultaneous power signals,5113.0,0.0,0.0
+realdriving_14,raw unavailable,excluded,,,
+realdriving_15,raw unavailable,excluded,,,
+realdriving_16,verified raw,insufficient simultaneous power signals,5542.0,0.0,0.0
+realdriving_17,raw unavailable,excluded,,,
+realdriving_18,raw unavailable,excluded,,,
+realdriving_19,verified raw,insufficient simultaneous power signals,5883.0,0.0,0.0
+realdriving_2,verified raw,eligible candidate,4597.0,4597.0,0.0
+realdriving_20,raw unavailable,excluded,,,
+realdriving_21,raw unavailable,excluded,,,
+realdriving_22,raw unavailable,excluded,,,
+realdriving_23,raw unavailable,excluded,,,
+realdriving_24,raw unavailable,excluded,,,
+realdriving_25,raw unavailable,excluded,,,
+realdriving_26,verified raw,insufficient simultaneous power signals,6526.0,0.0,0.0
+realdriving_27,verified raw,insufficient simultaneous power signals,5415.0,0.0,0.0
+realdriving_28,verified raw,eligible candidate,4283.0,4283.0,0.0
+realdriving_29,raw unavailable,excluded,,,
+realdriving_3,verified raw,eligible candidate,3113.0,3099.0,0.0
+realdriving_30,raw unavailable,excluded,,,
+realdriving_31,raw unavailable,excluded,,,
+realdriving_32,raw unavailable,excluded,,,
+realdriving_33,raw unavailable,excluded,,,
+realdriving_34,raw unavailable,excluded,,,
+realdriving_35,raw unavailable,excluded,,,
+realdriving_36,raw unavailable,excluded,,,
+realdriving_37,raw unavailable,excluded,,,
+realdriving_38,raw unavailable,excluded,,,
+realdriving_39,raw unavailable,excluded,,,
+realdriving_4,verified raw,eligible candidate,5619.0,5619.0,0.0
+realdriving_40,raw unavailable,excluded,,,
+realdriving_41,raw unavailable,excluded,,,
+realdriving_42,raw unavailable,excluded,,,
+realdriving_43,raw unavailable,excluded,,,
+realdriving_44,raw unavailable,excluded,,,
+realdriving_45,raw unavailable,excluded,,,
+realdriving_46,raw unavailable,excluded,,,
+realdriving_47,raw unavailable,excluded,,,
+realdriving_48,raw unavailable,excluded,,,
+realdriving_49,raw unavailable,excluded,,,
+realdriving_5,verified raw,insufficient simultaneous power signals,5099.0,0.0,0.0
+realdriving_50,raw unavailable,excluded,,,
+realdriving_51,raw unavailable,excluded,,,
+realdriving_52,raw unavailable,excluded,,,
+realdriving_53,raw unavailable,excluded,,,
+realdriving_54,raw unavailable,excluded,,,
+realdriving_55,raw unavailable,excluded,,,
+realdriving_56,raw unavailable,excluded,,,
+realdriving_57,raw unavailable,excluded,,,
+realdriving_58,raw unavailable,excluded,,,
+realdriving_59,raw unavailable,excluded,,,
+realdriving_6,verified raw,insufficient simultaneous power signals,5648.0,0.0,0.0
+realdriving_60,raw unavailable,excluded,,,
+realdriving_61,raw unavailable,excluded,,,
+realdriving_62,raw unavailable,excluded,,,
+realdriving_63,raw unavailable,excluded,,,
+realdriving_64,raw unavailable,excluded,,,
+realdriving_65,raw unavailable,excluded,,,
+realdriving_66,raw unavailable,excluded,,,
+realdriving_67,raw unavailable,excluded,,,
+realdriving_68,raw unavailable,excluded,,,
+realdriving_69,raw unavailable,excluded,,,
+realdriving_7,verified raw,insufficient simultaneous power signals,5598.0,0.0,0.0
+realdriving_70,raw unavailable,excluded,,,
+realdriving_71,raw unavailable,excluded,,,
+realdriving_72,raw unavailable,excluded,,,
+realdriving_73,raw unavailable,excluded,,,
+realdriving_74,raw unavailable,excluded,,,
+realdriving_75,raw unavailable,excluded,,,
+realdriving_76,raw unavailable,excluded,,,
+realdriving_77,raw unavailable,excluded,,,
+realdriving_78,raw unavailable,excluded,,,
+realdriving_79,raw unavailable,excluded,,,
+realdriving_8,verified raw,insufficient simultaneous power signals,5349.0,0.0,0.0
+realdriving_80,raw unavailable,excluded,,,
+realdriving_81,raw unavailable,excluded,,,
+realdriving_82,raw unavailable,excluded,,,
+realdriving_83,raw unavailable,excluded,,,
+realdriving_84,raw unavailable,excluded,,,
+realdriving_85,raw unavailable,excluded,,,
+realdriving_86,raw unavailable,excluded,,,
+realdriving_87,raw unavailable,excluded,,,
+realdriving_88,verified raw,eligible candidate,8405.0,8405.0,0.0
+realdriving_89,verified raw,eligible candidate,1960.0,1960.0,0.0
+realdriving_9,verified raw,insufficient simultaneous power signals,5949.0,0.0,0.0
+realdriving_90,verified raw,eligible candidate,4178.0,4178.0,0.0
+realdriving_91,verified raw,eligible candidate,4180.0,4180.0,0.0
+realdriving_92,verified raw,eligible candidate,7575.0,7575.0,0.0

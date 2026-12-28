@@ -1,0 +1,53 @@
+{
+  "42": {
+    "train": [
+      "realdriving_91",
+      "realdriving_3",
+      "realdriving_88",
+      "realdriving_90",
+      "realdriving_28",
+      "realdriving_89",
+      "realdriving_92"
+    ],
+    "validation": [
+      "realdriving_2"
+    ],
+    "test": [
+      "realdriving_4"
+    ]
+  },
+  "1": {
+    "train": [
+      "realdriving_28",
+      "realdriving_88",
+      "realdriving_3",
+      "realdriving_89",
+      "realdriving_92",
+      "realdriving_90",
+      "realdriving_4"
+    ],
+    "validation": [
+      "realdriving_2"
+    ],
+    "test": [
+      "realdriving_91"
+    ]
+  },
+  "2": {
+    "train": [
+      "realdriving_90",
+      "realdriving_89",
+      "realdriving_92",
+      "realdriving_4",
+      "realdriving_88",
+      "realdriving_2",
+      "realdriving_28"
+    ],
+    "validation": [
+      "realdriving_91"
+    ],
+    "test": [
+      "realdriving_3"
+    ]
+  }
+}

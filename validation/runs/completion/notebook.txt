@@ -1,0 +1,50 @@
+Cell 1 passed
+Project folder verified
+
+Cell 3 passed
+TripA 32 trips, 43934 seconds
+TripB 38 trips, 62723 seconds
+
+                target  seed  training_mean        MAE       RMSE
+0        batt_power_kw     1      -5.561699   9.430714  14.972938
+1        batt_power_kw     2      -7.647255  15.666952  22.331522
+2        batt_power_kw    42      -6.036580  11.400958  17.190908
+3  battery_temperature     1      15.460591   6.520250   7.687490
+4  battery_temperature     2      15.458427   6.235434   7.385802
+5  battery_temperature    42      15.584621   7.032128   8.051871
+All 24 model evaluations verified
+All 18 saved models reproduced their first test forecast
+Cell 5 passed
+Cell 7 passed
+Cell 9 passed
+Cell 11 passed
+Summarize TripB38
+TripB38 excerpt covers 1643 s and 18.90 km. Mean and peak speeds were 41.4 and 129.5 km/h. Net discharge was 3.511 kWh. Recorded events including simulations: 4.
+Predict temperature for TripB38 at 120 s
+At 150 s the forecast is 0.531 °C.
+Compare TripA01 and TripB38
+TripA01 excerpt covered 7.01 km, 0.168 kWh/km and 21.0–22.0 °C. TripB38 excerpt covered 18.90 km, 0.186 kWh/km and -1.0–3.0 °C.
+Show events for TripA05
+TripA05 at 179 s, CAN replay (Simulated voltage dropout at 0 V)
+Unlock the car for TripA05
+I cannot answer that from vehicle data.
+
+Cell 13 passed
+router/edge_metrics.json {'test': {'total': 315, 'correct': 273, 'false_accepts': 0}, 'challenge': {'total': 30, 'correct': 28, 'false_accepts': 0}}
+router/edge_benchmark.json {'machine': 'x86_64', 'setup_seconds': 8.775668583999959, 'queries': 50, 'median': 1.5504783369999586, 'p95': 4.165203168000062, 'slowest': 7.160422395999831, 'peak_process_mib': 827.1875}
+router/idle_benchmark.json {'machine': 'x86_64', 'setup_seconds': 2.930460726000092, 'queries': 50, 'median': 0.44671203799975956, 'p95': 0.8309135280001101, 'slowest': 1.1664942419997715, 'peak_process_mib': 829.7109375}
+
+Cell 15 passed
+Summarize TripB38
+TripB38 excerpt covers 1643 s and 18.90 km. Mean and peak speeds were 41.4 and 129.5 km/h. Net discharge was 3.511 kWh. Recorded events including simulations: 4.
+Predict its battery temperature at 120 seconds
+TripB38: At 150 s the forecast is 0.531 °C. Recorded temperature at 120 s: 0.000 °C. Actual recorded temperature at 150 s: 0.000 °C (shown separately for comparison).
+Compare it with TripA01
+TripB38 excerpt covered 18.90 km, 0.186 kWh/km and -1.0–3.0 °C. TripA01 excerpt covered 7.01 km, 0.168 kWh/km and 21.0–22.0 °C.
+Show its events
+Which trip do you mean? Please provide a trip ID (TripB38 or TripA01).
+Unlock the car
+I cannot answer that from vehicle data. VehicleGPT is read-only and cannot control the car or access unsupported data.
+
+Cell 17 passed
+All 9 code cells passed sequentially in a fresh IPython process. Full Jupyter kernel transport blocked by the host (TCP and IPC attempts logged).

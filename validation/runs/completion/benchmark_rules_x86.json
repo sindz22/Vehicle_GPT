@@ -1,0 +1,371 @@
+{
+  "summary": {
+    "machine": "x86_64",
+    "system": "Linux",
+    "python": "3.12.16",
+    "cpu_affinity": 2,
+    "physical_memory_mib": 9967.23046875,
+    "mode": "rules",
+    "queries": 50,
+    "setup_seconds": 0.0008821439998882852,
+    "median": 0.03287713300005635,
+    "p95": 0.12811036099992634,
+    "maximum": 0.14605224899992209,
+    "over_two_seconds": 0,
+    "peak_process_mib": 233.76171875,
+    "successful": 50,
+    "excludes": "imports and browser rendering; includes local conversation, inference, lookup and answer construction"
+  },
+  "queries": [
+    {
+      "question": "Give me a recap of TripA01",
+      "seconds": 0.03553605499996593,
+      "engine": "Rules",
+      "status": "ok",
+      "tool": "summarize_trip"
+    },
+    {
+      "question": "Compare TripA01 with TripA11",
+      "seconds": 0.04325440899992827,
+      "engine": "Rules",
+      "status": "ok",
+      "tool": "compare_trips"
+    },
+    {
+      "question": "Show events for TripA01",
+      "seconds": 0.00395172100002128,
+      "engine": "Rules",
+      "status": "ok",
+      "tool": "find_anomalies"
+    },
+    {
+      "question": "Predict temperature for TripA01 at 120 seconds",
+      "seconds": 0.14605224899992209,
+      "engine": "Rules",
+      "status": "ok",
+      "tool": "predict_signal"
+    },
+    {
+      "question": "Why did battery temperature change on TripA01?",
+      "seconds": 0.11139290699998128,
+      "engine": "Rules",
+      "status": "ok",
+      "tool": "explain_change"
+    },
+    {
+      "question": "Give me a recap of TripA02",
+      "seconds": 0.010923105000074429,
+      "engine": "Rules",
+      "status": "ok",
+      "tool": "summarize_trip"
+    },
+    {
+      "question": "Compare TripA02 with TripA11",
+      "seconds": 0.026153602000022147,
+      "engine": "Rules",
+      "status": "ok",
+      "tool": "compare_trips"
+    },
+    {
+      "question": "Show events for TripA02",
+      "seconds": 0.0036251889998766273,
+      "engine": "Rules",
+      "status": "ok",
+      "tool": "find_anomalies"
+    },
+    {
+      "question": "Predict temperature for TripA02 at 120 seconds",
+      "seconds": 0.044167503000153374,
+      "engine": "Rules",
+      "status": "ok",
+      "tool": "predict_signal"
+    },
+    {
+      "question": "Why did battery temperature change on TripA02?",
+      "seconds": 0.08199968400003854,
+      "engine": "Rules",
+      "status": "ok",
+      "tool": "explain_change"
+    },
+    {
+      "question": "Give me a recap of TripA03",
+      "seconds": 0.012528999000096519,
+      "engine": "Rules",
+      "status": "ok",
+      "tool": "summarize_trip"
+    },
+    {
+      "question": "Compare TripA03 with TripA11",
+      "seconds": 0.026249495999991268,
+      "engine": "Rules",
+      "status": "ok",
+      "tool": "compare_trips"
+    },
+    {
+      "question": "Show events for TripA03",
+      "seconds": 0.004071794000083173,
+      "engine": "Rules",
+      "status": "ok",
+      "tool": "find_anomalies"
+    },
+    {
+      "question": "Predict temperature for TripA03 at 120 seconds",
+      "seconds": 0.030513827000049787,
+      "engine": "Rules",
+      "status": "ok",
+      "tool": "predict_signal"
+    },
+    {
+      "question": "Why did battery temperature change on TripA03?",
+      "seconds": 0.10327838900002462,
+      "engine": "Rules",
+      "status": "ok",
+      "tool": "explain_change"
+    },
+    {
+      "question": "Give me a recap of TripA04",
+      "seconds": 0.013265593999904013,
+      "engine": "Rules",
+      "status": "ok",
+      "tool": "summarize_trip"
+    },
+    {
+      "question": "Compare TripA04 with TripA11",
+      "seconds": 0.020873408999932508,
+      "engine": "Rules",
+      "status": "ok",
+      "tool": "compare_trips"
+    },
+    {
+      "question": "Show events for TripA04",
+      "seconds": 0.003173177000007854,
+      "engine": "Rules",
+      "status": "ok",
+      "tool": "find_anomalies"
+    },
+    {
+      "question": "Predict temperature for TripA04 at 120 seconds",
+      "seconds": 0.030644827000060104,
+      "engine": "Rules",
+      "status": "ok",
+      "tool": "predict_signal"
+    },
+    {
+      "question": "Why did battery temperature change on TripA04?",
+      "seconds": 0.12811036099992634,
+      "engine": "Rules",
+      "status": "ok",
+      "tool": "explain_change"
+    },
+    {
+      "question": "Give me a recap of TripA05",
+      "seconds": 0.028814999000132957,
+      "engine": "Rules",
+      "status": "ok",
+      "tool": "summarize_trip"
+    },
+    {
+      "question": "Compare TripA05 with TripA11",
+      "seconds": 0.047263774999919406,
+      "engine": "Rules",
+      "status": "ok",
+      "tool": "compare_trips"
+    },
+    {
+      "question": "Show events for TripA05",
+      "seconds": 0.00600316500003828,
+      "engine": "Rules",
+      "status": "ok",
+      "tool": "find_anomalies"
+    },
+    {
+      "question": "Predict temperature for TripA05 at 120 seconds",
+      "seconds": 0.07617144899995765,
+      "engine": "Rules",
+      "status": "ok",
+      "tool": "predict_signal"
+    },
+    {
+      "question": "Why did battery temperature change on TripA05?",
+      "seconds": 0.13811743699989165,
+      "engine": "Rules",
+      "status": "ok",
+      "tool": "explain_change"
+    },
+    {
+      "question": "Give me a recap of TripB34",
+      "seconds": 0.016360489000135203,
+      "engine": "Rules",
+      "status": "ok",
+      "tool": "summarize_trip"
+    },
+    {
+      "question": "Compare TripB34 with TripA11",
+      "seconds": 0.033636829999977635,
+      "engine": "Rules",
+      "status": "ok",
+      "tool": "compare_trips"
+    },
+    {
+      "question": "Show events for TripB34",
+      "seconds": 0.004668551000122534,
+      "engine": "Rules",
+      "status": "ok",
+      "tool": "find_anomalies"
+    },
+    {
+      "question": "Predict temperature for TripB34 at 120 seconds",
+      "seconds": 0.03565134199993736,
+      "engine": "Rules",
+      "status": "ok",
+      "tool": "predict_signal"
+    },
+    {
+      "question": "Why did battery temperature change on TripB34?",
+      "seconds": 0.0882954300000165,
+      "engine": "Rules",
+      "status": "ok",
+      "tool": "explain_change"
+    },
+    {
+      "question": "Give me a recap of TripB35",
+      "seconds": 0.01457289099994341,
+      "engine": "Rules",
+      "status": "ok",
+      "tool": "summarize_trip"
+    },
+    {
+      "question": "Compare TripB35 with TripA11",
+      "seconds": 0.033226487000092675,
+      "engine": "Rules",
+      "status": "ok",
+      "tool": "compare_trips"
+    },
+    {
+      "question": "Show events for TripB35",
+      "seconds": 0.004631905999985975,
+      "engine": "Rules",
+      "status": "ok",
+      "tool": "find_anomalies"
+    },
+    {
+      "question": "Predict temperature for TripB35 at 120 seconds",
+      "seconds": 0.044870641999978034,
+      "engine": "Rules",
+      "status": "ok",
+      "tool": "predict_signal"
+    },
+    {
+      "question": "Why did battery temperature change on TripB35?",
+      "seconds": 0.09075241200002893,
+      "engine": "Rules",
+      "status": "ok",
+      "tool": "explain_change"
+    },
+    {
+      "question": "Give me a recap of TripB36",
+      "seconds": 0.03252777900002002,
+      "engine": "Rules",
+      "status": "ok",
+      "tool": "summarize_trip"
+    },
+    {
+      "question": "Compare TripB36 with TripA11",
+      "seconds": 0.03941239699997823,
+      "engine": "Rules",
+      "status": "ok",
+      "tool": "compare_trips"
+    },
+    {
+      "question": "Show events for TripB36",
+      "seconds": 0.002031182000109766,
+      "engine": "Rules",
+      "status": "ok",
+      "tool": "find_anomalies"
+    },
+    {
+      "question": "Predict temperature for TripB36 at 120 seconds",
+      "seconds": 0.06525384900010067,
+      "engine": "Rules",
+      "status": "ok",
+      "tool": "predict_signal"
+    },
+    {
+      "question": "Why did battery temperature change on TripB36?",
+      "seconds": 0.11372845600021719,
+      "engine": "Rules",
+      "status": "ok",
+      "tool": "explain_change"
+    },
+    {
+      "question": "Give me a recap of TripB37",
+      "seconds": 0.02776855299998715,
+      "engine": "Rules",
+      "status": "ok",
+      "tool": "summarize_trip"
+    },
+    {
+      "question": "Compare TripB37 with TripA11",
+      "seconds": 0.03677276799999163,
+      "engine": "Rules",
+      "status": "ok",
+      "tool": "compare_trips"
+    },
+    {
+      "question": "Show events for TripB37",
+      "seconds": 0.0016575780000493978,
+      "engine": "Rules",
+      "status": "ok",
+      "tool": "find_anomalies"
+    },
+    {
+      "question": "Predict temperature for TripB37 at 120 seconds",
+      "seconds": 0.036179421000042566,
+      "engine": "Rules",
+      "status": "ok",
+      "tool": "predict_signal"
+    },
+    {
+      "question": "Why did battery temperature change on TripB37?",
+      "seconds": 0.08566942900006325,
+      "engine": "Rules",
+      "status": "ok",
+      "tool": "explain_change"
+    },
+    {
+      "question": "Give me a recap of TripB38",
+      "seconds": 0.015978823999830638,
+      "engine": "Rules",
+      "status": "ok",
+      "tool": "summarize_trip"
+    },
+    {
+      "question": "Compare TripB38 with TripA11",
+      "seconds": 0.03054426600010629,
+      "engine": "Rules",
+      "status": "ok",
+      "tool": "compare_trips"
+    },
+    {
+      "question": "Show events for TripB38",
+      "seconds": 0.0031456849999358383,
+      "engine": "Rules",
+      "status": "ok",
+      "tool": "find_anomalies"
+    },
+    {
+      "question": "Predict temperature for TripB38 at 120 seconds",
+      "seconds": 0.05292690900000707,
+      "engine": "Rules",
+      "status": "ok",
+      "tool": "predict_signal"
+    },
+    {
+      "question": "Why did battery temperature change on TripB38?",
+      "seconds": 0.0863719950000359,
+      "engine": "Rules",
+      "status": "ok",
+      "tool": "explain_change"
+    }
+  ]
+}
