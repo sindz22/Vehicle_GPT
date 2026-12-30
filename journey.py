@@ -13,6 +13,26 @@ import lightgbm as lgb
 
 from clean_uds import clean_uds_frame_causal
 
+_JOURNEY_ROUTER = None
+_JOURNEY_ROUTER_LOADED = False
+_CONF_CUT = 0.22
+
+
+def _predict_journey_category(q: str) -> tuple[str | None, float]:
+    """Use the separate offline multilingual router if present; else (None, 0.0)."""
+    global _JOURNEY_ROUTER, _JOURNEY_ROUTER_LOADED
+    if not _JOURNEY_ROUTER_LOADED:
+        _JOURNEY_ROUTER_LOADED = True
+        p = Path("journey_router/model.joblib")
+        if p.exists():
+            import joblib
+            _JOURNEY_ROUTER = joblib.load(p)
+    if _JOURNEY_ROUTER is None:
+        return None, 0.0
+    probs = _JOURNEY_ROUTER.predict_proba([q.lower()])[0]
+    idx = int(probs.argmax())
+    return str(_JOURNEY_ROUTER.classes_[idx]), float(probs[idx])
+
 ALLOWED_CARS = {
     "bmw_i3": "BMW i3",
     "vw_id3": "VW ID.3",
@@ -313,7 +333,7 @@ def answer_journey_structured(df: pd.DataFrame, question: str, car_model: str) -
         return "", ""
     s = compute_summary(df, car_model)
 
-    if re.search(r"\b(?:how many more km|remaining range|range left|km left|how far.*left)\b", q):
+    if re.search(r"\b(?:how many more (?:km|kilometers?)|remaining range|range left|km left|how far.*left)\b", q):
         est = estimate_remaining(df, car_model)
         if not est["ok"]:
             if car_model == "bmw_i3":
@@ -432,9 +452,37 @@ def answer_journey_structured(df: pd.DataFrame, question: str, car_model: str) -
             return "Everything looks normal in the basic checks.", "Not a diagnosis. Flatline voltage rule is only applied when current is present."
         return "I spotted a few possible issues to check (not a diagnosis).", "\n".join(f"- {f}" for f in flags)
 
+    # Multilingual trained router fallback (no non-English text is blocked)
+    cat, conf = _predict_journey_category(q)
+    if cat is not None and conf < _CONF_CUT:
+        return (
+            "I'm not sure what you meant. Could you ask about remaining time, remaining distance, battery level, speed, temperature, energy, or unusual readings?",
+            f"Journey router confidence {conf:.2f} below threshold {_CONF_CUT:.2f}.",
+        )
+    cat_to_query = {
+        "remaining_time": "how long will battery last",
+        "remaining_distance": "how many more km will it run",
+        "battery_level": "battery level",
+        "distance_covered": "distance covered",
+        "avg_speed": "average speed",
+        "top_speed": "top speed",
+        "temp_trend": "temperature trend",
+        "temp_forecast": "forecast temperature",
+        "unusual_readings": "unusual readings",
+        "energy_used": "energy used",
+    }
+    if cat == "unsupported":
+        return (
+            "I can't help with that request. I can only answer read-only questions about your uploaded trip.",
+            f"Classified as `unsupported` (confidence {conf:.2f}).",
+        )
+    if cat in cat_to_query:
+        main, det = answer_journey_structured(df, cat_to_query[cat], car_model)
+        return main, f"Router: `{cat}` (confidence {conf:.2f}). {det}"
+
     return (
         "Try asking about distance, speed, battery percentage, energy used, temperature, remaining time, remaining range, or unusual readings.",
-        "Rule-based matcher for the Current journey tab.",
+        "Rule-based fallback (journey router file not found or unmatched).",
     )
 
 

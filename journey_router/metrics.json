@@ -1,0 +1,90 @@
+{
+  "backend": "char_wb_tfidf_logreg (base qwen/ weights not present locally)",
+  "train_n": 113,
+  "val_n": 44,
+  "test_n": 44,
+  "test_correct": 29,
+  "test_accuracy": 0.659,
+  "per_language": {
+    "en": {
+      "correct": 8,
+      "total": 11,
+      "accuracy": 0.727
+    },
+    "hi": {
+      "correct": 5,
+      "total": 11,
+      "accuracy": 0.455
+    },
+    "hinglish": {
+      "correct": 10,
+      "total": 11,
+      "accuracy": 0.909
+    },
+    "kn": {
+      "correct": 6,
+      "total": 11,
+      "accuracy": 0.545
+    }
+  },
+  "per_category": {
+    "avg_speed": {
+      "correct": 4,
+      "total": 4,
+      "accuracy": 1.0
+    },
+    "battery_level": {
+      "correct": 3,
+      "total": 4,
+      "accuracy": 0.75
+    },
+    "distance_covered": {
+      "correct": 2,
+      "total": 4,
+      "accuracy": 0.5
+    },
+    "energy_used": {
+      "correct": 2,
+      "total": 4,
+      "accuracy": 0.5
+    },
+    "remaining_distance": {
+      "correct": 2,
+      "total": 4,
+      "accuracy": 0.5
+    },
+    "remaining_time": {
+      "correct": 4,
+      "total": 4,
+      "accuracy": 1.0
+    },
+    "temp_forecast": {
+      "correct": 2,
+      "total": 4,
+      "accuracy": 0.5
+    },
+    "temp_trend": {
+      "correct": 1,
+      "total": 4,
+      "accuracy": 0.25
+    },
+    "top_speed": {
+      "correct": 1,
+      "total": 4,
+      "accuracy": 0.25
+    },
+    "unsupported": {
+      "correct": 4,
+      "total": 4,
+      "accuracy": 1.0
+    },
+    "unusual_readings": {
+      "correct": 4,
+      "total": 4,
+      "accuracy": 1.0
+    }
+  },
+  "unsupported_false_accepts": 0,
+  "false_accept_examples": [],
+  "confidence_threshold": 0.22
+}
