@@ -7,6 +7,15 @@ import pandas as pd
 from conversation import Context, respond
 from clean_uds import clean_uds_frame_causal
 from history import History, TEMP, POWER
+from journey import (
+    ALLOWED_CARS,
+    EXPECTED_UNITS,
+    answer_journey_structured,
+    compute_summary,
+    detect_unusual_readings,
+    estimate_remaining,
+    load_and_validate_csv,
+)
 
 ROOT = Path(__file__).resolve().parent
 VEHICLE_LABELS = {
@@ -169,7 +178,9 @@ with closing(h.con) as con:
     c4.metric("Energy (net)", energy_str)
 
     st.write("")
-    tab_chat, tab_charts, tab_events, tab_about = st.tabs(["Chat", "Charts", "Events", "About"])
+    tab_chat, tab_charts, tab_events, tab_journey, tab_about = st.tabs(
+        ["Chat", "Charts", "Events", "Current journey", "About"]
+    )
 
     with tab_chat:
         ctx = st.session_state.vg_context
@@ -307,6 +318,78 @@ with closing(h.con) as con:
         else:
             st.markdown('<span class="badge-ok">No stored events</span>', unsafe_allow_html=True)
             st.write("No recorded or simulated events for this trip.")
+
+    with tab_journey:
+        st.markdown("**Upload your current journey CSV**")
+        st.caption(
+            "All numbers are computed in Python from your uploaded file. "
+            "Missing columns are reported honestly (never invented)."
+        )
+        j_car = st.selectbox(
+            "Car model for uploaded journey",
+            list(ALLOWED_CARS.keys()),
+            format_func=lambda v: ALLOWED_CARS[v],
+            key="vg_journey_car",
+        )
+        sample_path = ROOT / "sample_current_journey.csv"
+        if sample_path.exists():
+            st.download_button(
+                "Download sample CSV (CUP1_T01 excerpt)",
+                data=sample_path.read_bytes(),
+                file_name="sample_current_journey.csv",
+                mime="text/csv",
+            )
+        uploaded = st.file_uploader("Upload journey CSV", type=["csv"], key="vg_journey_csv")
+        if uploaded is not None:
+            j_df, j_errors, j_info = load_and_validate_csv(uploaded)
+            for msg in j_errors:
+                st.warning(msg)
+            if j_df is not None and not j_df.empty:
+                st.caption(
+                    f"Loaded {j_info.get('rows', len(j_df))} rows · "
+                    f"Duration {j_info.get('duration_s', 0):.0f} s · "
+                    f"Columns: {', '.join(j_info.get('present_cols', []))}"
+                )
+                s = compute_summary(j_df, j_car)
+                m1, m2, m3, m4 = st.columns(4)
+                m1.metric("Distance", f"{s['distance_km']:.2f} km" if s["distance_km"] is not None else "Not available")
+                m2.metric("Duration", format_duration(s["duration_s"]))
+                m3.metric("Battery (SoC)", f"{s['soc_now']:.1f}%" if s["soc_now"] is not None else "Not available")
+                m4.metric("Energy (net)", f"{s['energy_kwh']:.3f} kWh" if s["energy_kwh"] is not None else "Not available")
+
+                est = estimate_remaining(j_df, j_car)
+                if est["ok"]:
+                    st.info(
+                        f"**Estimated remaining:** ~{est['est_remaining_min']:.1f} min"
+                        + (f" / ~{est['est_remaining_km']:.1f} km" if est["est_remaining_km"] is not None else "")
+                        + f" (drain {est['rate_pct_per_min']:.3f}%/min). {est['note']}"
+                    )
+                else:
+                    st.caption(f"Remaining range/time: {est['reason']}")
+
+                flags = detect_unusual_readings(j_df)
+                if flags:
+                    st.warning("Possible issues (not diagnoses):\n- " + "\n- ".join(flags))
+
+                with st.form("vg_journey_form", clear_on_submit=True):
+                    fc1, fc2 = st.columns([6, 1])
+                    j_q = fc1.text_input(
+                        "Ask about your uploaded journey",
+                        placeholder="e.g. How many more km will it run?",
+                        label_visibility="collapsed",
+                        key="vg_journey_q",
+                    )
+                    submitted = fc2.form_submit_button("➤", use_container_width=True)
+                if submitted and j_q and j_q.strip():
+                    main_ans, tech_details = answer_journey_structured(j_df, j_q.strip(), j_car)
+                    st.write(main_ans)
+                    with st.expander("Technical details"):
+                        st.caption(tech_details)
+        else:
+            st.caption(
+                "Expected columns & units: "
+                + " · ".join(f"`{k}` ({v})" for k, v in EXPECTED_UNITS.items())
+            )
 
     with tab_about:
         st.markdown("**About VehicleGPT**")

@@ -16,7 +16,7 @@ DEFAULT_UDS = Path(r"C:\Users\sindh\ev_uds_dataset\data\uds_data")
 SIGNAL_MAP = {
     4: "velocity",
     1200: "battery_voltage",
-    1272: "hv_battery_temp_inlet",
+    1272: "hv_battery_temp_i    nlet",
     1273: "hv_battery_temp_outlet",
     900: "hv_soc",
     15: "ambient_air_temp",
